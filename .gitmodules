@@ -1,0 +1,24 @@
+[submodule "volume/src/hmp_utils"]
+	path = volume/src/hmp_utils
+	url = https://github.com/MichaelVanuzzo/hmp_utils.git
+[submodule "volume/src/rt_hmp_utils"]
+	path = volume/src/rt_hmp_utils
+	url = https://github.com/MichaelVanuzzo/rt_hmp_utils.git
+[submodule "volume/ros-ws/src/rt_hmp_interfaces"]
+	path = volume/ros-ws/src/rt_hmp_interfaces
+	url = https://github.com/MichaelVanuzzo/rt_hmp_interfaces.git
+[submodule "volume/ros-ws/src/rt_human_motion_predictor"]
+	path = volume/ros-ws/src/rt_human_motion_predictor
+	url = https://github.com/MichaelVanuzzo/rt_human_motion_predictor.git
+[submodule "volume/ros-ws/src/pose-prediction-launch"]
+	path = volume/ros-ws/src/pose-prediction-launch
+	url = https://github.com/MichaelVanuzzo/pose-prediction-launch.git
+[submodule "volume/ros-ws/src/pose-estimation"]
+	path = volume/ros-ws/src/pose-estimation
+	url = https://github.com/MichaelVanuzzo/pose-estimation.git
+[submodule "volume/ros-ws/src/pose-estimation-launch"]
+	path = volume/ros-ws/src/pose-estimation-launch
+	url = https://github.com/MichaelVanuzzo/pose-estimation-launch.git
+[submodule "volume/ros-ws/src/rt-hmp-experiment"]
+	path = volume/ros-ws/src/rt-hmp-experiment
+	url = https://github.com/MichaelVanuzzo/rt-hmp-experiment.git
