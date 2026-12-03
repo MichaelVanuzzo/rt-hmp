@@ -1,0 +1,16 @@
+.git
+**/.git
+.vscode
+**/.vscode
+**/__pycache__
+**/*.pyc
+
+volume/*
+!volume/src
+!volume/ros-ws
+!volume/lib
+
+volume/ros-ws/*
+!volume/ros-ws/src
+volume/lib/*.tar.gz
+volume/lib/*.zip

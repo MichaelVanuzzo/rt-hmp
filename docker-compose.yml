@@ -1,0 +1,39 @@
+services:
+  rt-hmp:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: rt-hmp:latest
+    container_name: rt-hmp
+    working_dir: /volume/ros-ws
+    tty: true
+    stdin_open: true
+    privileged: true
+    network_mode: host
+    ipc: host
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    environment:
+      - DISPLAY=${DISPLAY}
+      - XAUTHORITY=${XAUTHORITY}
+      - XDG_RUNTIME_DIR=${XDG_RUNTIME_DIR}
+      - NVIDIA_DRIVER_CAPABILITIES=all
+      - QT_X11_NO_MITSHM=1
+      - ROS_DOMAIN_ID=42
+    volumes:
+      - /tmp/.X11-unix:/tmp/.X11-unix:rw
+      - ./volume:/volume
+    devices:
+      - /dev/dri
+      - /dev/snd
+      - /dev/input
+      - /dev/bus/usb
+    ulimits:
+      rtprio: 99
+    entrypoint: /bin/bash
+    command: -c "source /opt/ros/humble/setup.bash && [ -f install/setup.bash ] && source install/setup.bash; exec bash"
